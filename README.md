@@ -1,16 +1,22 @@
-## Hi there 👋
+# Hi, I'm Brandon Drake 👋
 
-<!--
-**brandon-drake/brandon-drake** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+SVP of IT with a focus on cloud infrastructure, enterprise security, and operational tooling. I use this space to manage and version my cloud operations work across a multi-platform environment.
 
-Here are some ideas to get you started:
+## 🛠️ What I work with
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+| Platform | Focus |
+|---|---|
+| ☁️ AWS | Infrastructure, IAM policies, Terraform |
+| 🔷 Azure | Cloud services, Bicep, Azure Pipelines |
+| 🔐 Entra ID | Identity, conditional access, app registrations |
+| 📱 Intune | Device management, compliance policies |
+| 🔥 Fortinet | Network security, firewall policy |
+| 📊 Datadog | Monitoring, dashboards, synthetics |
+
+## 📁 Repos
+
+- **[cloud-ops](https://github.com/brandon-drake/cloud-ops)** — Infrastructure and operations scripts across AWS, Azure, Entra ID, Intune, Fortinet, and Datadog
+
+## 📫 Get in touch
+
+- LinkedIn: [Brandon Drake](https://www.linkedin.com/in/brandon-drake-a237343/)
